@@ -2,13 +2,19 @@ Universidade Federal do Rio Grande do Sul - Instituto de Informática
 Orientador: Prof. Dr. Juliano Araújo Wickbolt
 Aluno: Igor Martins Silva
 
+
 Tutorial instalação srsRan-5G(srsRAN Project)
+
+
 
 Atualizado:27/09/2023
 
+
 foi usado o Ubuntu terminal 20.04.6 LTS no computador
 
+
 → Instalação do núcleo do 5g(Open5GS Core)
+
 
 1.0 -  Precisa-se ter instalado no computador o cmake e o gcc.
 
