@@ -6,7 +6,7 @@ Tutorial instalação srsRan-5G(srsRAN Project)
 
 Atualizado:27/09/2023
 
-foi usado o Ubuntu terminal 20.04.6 LTS no computador
+foi usado o Ubuntu terminal 20.04.6 LTS para rodar esse tutorial
 
 → Instalação do núcleo do 5g(Open5GS Core)
 
@@ -29,14 +29,17 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
 	sudo apt-get install libuhd-dev uhd-host
 
 3.2.1 – lembre-se de instalar as imagens do uhd.
+
 	uhd_images_downloader
 	uhd_usrp_probe
 	uhd_find_devices
 
 
 4.0 – Clonado e fazendo build, clone o projeto:
+
 	git clone https://github.com/srsRAN/srsRAN_Project.git
 4.1 – Agora faça o build do projeto:
+
 	cd srsRAN_Project
 	mkdir build
 	cd build
@@ -45,12 +48,14 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
 	make test -j $(nproc)
 
 4.2 – Apos isso faça a instalação com:
+
 	sudo make install
 
 
 5.0 -  Você também pode optar por fazer a instalação por pacotes:
 
-	sudo add-apt-repository ppa:softwareradiosystems/srsran-	project
+
+	sudo add-apt-repository ppa:softwareradiosystems/srsran-project
 	sudo apt-get update
 	sudo apt-get install srsran-project -y
 
@@ -62,7 +67,7 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
  
 	sudo gnb -c <config file>
 
-	Iremos configurar esses arquivos posteriormente para eles funcionarem corretamente.
+ Iremos configurar esses arquivos posteriormente para eles funcionarem corretamente.
 
 → Instalação do usuário(srsUE)
 
@@ -91,7 +96,7 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
 
 	sudo ldconfig
 
-	Apos a finalização dessa etapa, temos o srsRAN UE.
+Apos a finalização dessa etapa, temos o srsRAN UE.
 
 → Configurando o core do srsRAN e o srsUE
 	Primeiramente teremos que instalar o ZeroMQ para ajudar no na comunicação da internet e notificações sobre o tráfego. Após isso teremos que criar um usuario no webUI para conenctar no USRPs e depois iremos configurar os USRPs para se comunicarem entre si.
@@ -109,6 +114,7 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
 
 
 10.1 – Preste atenção para ver se aparece na saida do console as seguinte linhas:
+	
 	...
 	-- FINDING ZEROMQ.
 	-- Checking for module 'ZeroMQ'
@@ -146,6 +152,7 @@ foi usado o Ubuntu terminal 20.04.6 LTS no computador
 
 
 11.1 – Após isso e realizar o login, deve-se criar um UE, colocando as seguintes configurações nele:
+
 	login:admin
 	senha:1423
 
